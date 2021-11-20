@@ -1,6 +1,7 @@
 Welcome to the Python2Abaqus-Automation- wiki!
-Here are some pictures of the Eye of Sauron!
+We will be learning the scripting via python 
 
-Just the photo.
+File - Cstud.py
+Bending of stud
 
  ![](https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Deflection.png)
