@@ -1,2 +1,8 @@
 Welcome to the Python2Abaqus-Automation- wiki!
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+Here are some pictures of the Eye of Sauron!
+
+Just the photo.
+
+[[/Python2Abaqus-Automation/eye.jpg]]
+
+With alt.
