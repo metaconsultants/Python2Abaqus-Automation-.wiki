@@ -3,7 +3,42 @@ We will be learning the scripting via python
 
 **File - Cstud.py**
 # Bending of stud
-Under the application of pressure loading, modelling of C type of stud is illustrated. It is to be noted that shell type of element used for discretizing the stud.  The top and bottom edges are pinned.
-One can also observe a little wrinkling on the web of I Stud. 
 
- ![](https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/deformation.png)
+
+<h1>Python2Abaqus-Automation</h1>
+
+<h2>Tutorial 1</h2>
+<p> There are several sizes of studs available in the market. And structural engineers always try to check its integrity under various applications e.g. estimation of drywall partition system, development of lightweight systems etc. 
+
+
+<p>Under the application of wind pressure loading, modelling of <code>C type</code> & <code>I type</code> of stud is illustrated. Using python interface, the model was built and under pinned boundary conditions at top and bottom ends static analysis was performed. The section of studs was modelled using shell element with 0.5 mm thickness and the material property was assigned as 170 GPa. The discretization follows  quad type of <code>S4</code> elements. For the same pressure, the magnitude of deformation (U) plotted at the last time step is more for I stud in comparison to C stud. Since there is no return length for I stud, we can also observe a kind of wrinkling at the top and bottom ends. </p>
+
+<p>Two spaces at the end of a line<br />
+produce a line break.</p>
+
+<p>Text attributes <em>italic</em>,
+<strong>bold</strong>, <code>monospace</code>. Some implementations may use <i>single-asterisks</i> for italic text.</p>
+
+<p>Horizontal rule:</p>
+
+<hr />
+
+<p>Strikethrough:</p>
+<s>strikethrough</s>
+
+<p>Applcations:</p>
+
+<ol>
+  <li>Drywall Partition 
+    <ul>
+      <li>apple</li>
+      <li>banana</li>
+    </ul>
+  </li>
+  <li>vegetables
+    <ul>
+      <li>carrot</li>
+      <li>broccoli</li>
+    </ul>
+  </li>
+</ol>
