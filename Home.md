@@ -3,5 +3,6 @@ We will be learning the scripting via python
 
 <h1>Python2Abaqus-Automation</h1>
 
-Summary
+Tutorial 1 - Bending of studs under wind pressure loading  
+Tu
  
