@@ -1,10 +1,6 @@
 Welcome to the Python2Abaqus-Automation- wiki!
 We will be learning the scripting via python 
 
-**File - Cstud.py**
-# Bending of stud
-
-
 <h1>Python2Abaqus-Automation</h1>
 
 <h2>Tutorial 1</h2>
@@ -12,7 +8,8 @@ We will be learning the scripting via python
 
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial_1/Images/Studs.PNG" width=500 align=left>
 
-<p>Under the application of wind pressure loading, modelling of <code>C type</code> & <code>I type</code> of stud is illustrated. Using python interface, the model was built and under-pinned boundary conditions at top and bottom end static analysis was performed. The section of studs was modelled using shell element with 0.5 mm thickness and the material property was assigned as 170 GPa. The discretization follows  quad type of <code>S4</code> elements. Since we are expecting the significant amount of bending, it is recommended to use large deformation analysis <code>NLGEOM = On</code>. For the same pressure, the magnitude of deformation (U) plotted at the last time step is more for I stud in comparison to C stud. Since there is no return length for I stud, we can also observe a kind of wrinkling at the top and bottom ends. </p>
+<p>Under the application of wind pressure loading, modelling of <code>C type</code> & <code>I type</code> of stud is illustrated. Using python interface, the model was built and under-pinned boundary conditions at top and bottom end static analysis was performed. The section of studs was modelled using shell element with 0.5 mm thickness and the material property was assigned as 170 GPa. The discretization follows  quad type of <code>S4</code> elements. Since we are expecting a significant amount of bending, it is recommended to use large deformation analysis <code>NLGEOM = On</code>. For the same pressure, the magnitude of deformation (U) plotted at the last time step is more for I stud in comparison to C stud. Since there is no return length for I stud, we can also observe a kind of wrinkling at the top and bottom ends. </p>
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial_1/Images/deformation.png" width=500 align=left>
 
 <p>Two spaces at the end of a line<br />
 produce a line break.</p>
