@@ -9,5 +9,5 @@ After rearranging the cells under the same boundary condition qualitatively we g
 However, in the third case, we see compressive is dominant over the bending and results in a compressed state. 
 
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/img3.png" width=400 align=left> <br />
-The beauty of this analysis lies in the tunable response based on the rearrangements of unit cells. And such features can be used for developing smart structures e.g. if we want to have flapping mode 2 or compression mode such concepts can be applied. The design of the structure can clubbed with data science & ML based alogs for selecting the best combination of unit cells for  
+The beauty of this analysis lies in the tunable response based on the rearrangements of unit cells. And such features can be used for developing smart structures e.g. if we want to have flapping mode 2 or compression mode such concepts can be applied. The design of the structure can club with data science & ML-based algorithms for selecting the best combination of unit cells for the target design. The subject is just not limited to structural applications but can also be explored for vibroacoustic phenomena. 
  
