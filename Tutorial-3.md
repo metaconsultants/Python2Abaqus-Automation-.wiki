@@ -8,7 +8,7 @@ After rearranging the cells under the same boundary condition qualitatively we g
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/img2.PNG" width=400 align=left> <br />
 However, in the third case, we see compressive is dominant over the bending and results in a compressed state. 
 
-<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/img3.PNG" width=400 align=left> <br />
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/img3.png" width=400 align=left> <br />
 
 The beauty of this analysis lies in the tunable response based on the rearrangements. And such features can be used for smart structure applications. 
  
