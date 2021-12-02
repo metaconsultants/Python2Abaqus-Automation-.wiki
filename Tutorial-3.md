@@ -1,4 +1,4 @@
-We will be learning the scripting via python. This repo contains files that can be used to automate and simplify the modelling problems in mechanics at hand.   <br />
+With the advancement of additive manufacturing technologies recently, the design of man-made materials comprising of several unit cells are of utmost importance.  The selection of unit cell is crucial further for optimizing the structural response. There are several benefits in particular to design of such unit cells (may have holes of circular, elliptical or square shape) due to lightweight in nature. These structures can be used for application like soft robotics, biomechanics and in automotive domain particular to crash applications.       <br />
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/1.png" width=200 align=left> <br />
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/2.png" width=200 align=left> <br />
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/3.png" width=200 align=left> <br />
