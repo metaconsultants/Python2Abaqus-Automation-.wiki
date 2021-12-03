@@ -1,4 +1,9 @@
-With the advancement of additive manufacturing technologies recently, the design of man-made materials comprising of several unit cells are of utmost importance.  The selection of unit cells is crucial further for optimizing the structural response. There are several benefits, in particular, to the design of such unit cells (may have holes of circular, elliptical or square shape) being lightweight in nature. These structures can be used for applications like soft robotics, biomechanics and in the automotive domain particular to crash applications.       <br />
+With the advancement of additive manufacturing technologies recently, the design of man-made materials comprising of several unit cells are of utmost importance.  The selection of unit cells (depicted below) is crucial further for optimizing the structural response. <br />
+
+
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/master.PNG" width=400 align=left>  
+
+There are several benefits, in particular, to the design of such unit cells (may have holes of circular, elliptical or square shape) being lightweight in nature. These structures can be used for applications like soft robotics, biomechanics and in the automotive domain particular to crash applications.       <br />
 
 In this study, we have randomly assembled the predefined unit cells for simple static analysis. The choice of the unit cell is dependent on the application. We apply compression on the right side and the left side is fully constrained. The deformation is plotted at the last time step. After observing carefully, we notice the centerline deflection follows the trigonometric kind of function here 
 
