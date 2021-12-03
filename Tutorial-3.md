@@ -1,7 +1,7 @@
 With the advancement of additive manufacturing technologies recently, the design of man-made materials comprising of several unit cells are of utmost importance.  The selection of unit cells (depicted below) is crucial further for optimizing the structural response. <br />
 
 
-<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/master.PNG" width=400 align=left>  
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%203/images/master.PNG" width=600 align=left>  
 
 There are several benefits, in particular, to the design of such unit cells (may have holes of circular, elliptical or square shape) being lightweight in nature. These structures can be used for applications like soft robotics, biomechanics and in the automotive domain particular to crash applications.       <br />
 
