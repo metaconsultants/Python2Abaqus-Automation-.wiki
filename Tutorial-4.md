@@ -1,4 +1,9 @@
-With the advancement of additive manufacturing technologies recently, the design of man-made materials comprising of several unit cells are of utmost importance. The selection of unit cells (depicted below) is crucial further for optimizing the structural response.
+Let's design a spring using automation in Abaqus which considers the following parameters
+* Outer diameter (De)
+* Inner diameter (Di)
+* Thickness (t)
+* Cone height of an unloaded disc spring (h0)
+* Height of an unloaded disc spring (l0)
 
 
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%204/discspring.png" width=400 align=left>  
