@@ -6,4 +6,4 @@ Let's design a spring using automation in Abaqus which considers the following p
 * Height of an unloaded disc spring (l0)
 
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%204/discspring1.png" width=400 align=left>  
-The idea is to compute spring load vs travel curve. 
+The idea is to compute spring load vs travel curve using a simple axis-symmetric model. 
