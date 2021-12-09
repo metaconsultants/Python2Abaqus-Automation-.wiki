@@ -13,7 +13,8 @@ The idea is to compute spring load vs travel curve using a simple axis-symmetric
   
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%204/stress.png" width=400 align=left>   
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%204/stress2.png" width=400 align=left> 
+ <br />
 
-The disc gets compressed and the maximum von Mises stress is concentrated at the point of application.        <br />
+The disc gets compressed and the maximum von Mises stress is concentrated at the point of application.       
 
 In this study, we have randomly assembled the predefined unit cells for simple static analysis. The choice of the unit cell is dependent on the application. We apply compression on the right side and the left side is fully constrained. The deformation is plotted at the last time step. After observing carefully, we notice the centerline deflection follows the trigonometric kind of function here 
