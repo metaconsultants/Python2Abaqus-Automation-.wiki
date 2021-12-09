@@ -17,5 +17,6 @@ The idea is to compute spring load vs travel curve using a simple axis-symmetric
 <br />
 
 The disc gets compressed and the maximum von Mises stress is concentrated at the point of application.  The reaction force response against the travel is recorded at the reference point of the upper rigid body. This can serve as a calculator for the design of experiments (DOEs)      
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%204/rf_time.png" width=400 align=left> 
 
  
