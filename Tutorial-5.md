@@ -2,3 +2,5 @@ Sensitivity analysis is to study the collection of techniques that measures how 
 
 In this work, we have computed the partition stiffness in finite element as a function of elastic modulus of c type stud, board, screw bonding stiffness in pull and shear direction (size 48S50). The variations within the parameters were considered uniform and in the range of +/- 5%. Under these conditions, more than 100 finite element models were generated. The partition stiffness of the system was derived by using displacement and partition height. 
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%205/partition_stiffness.png" width=400 align=left> 
+Using the **SALIB** package, we have plotted the scatter graph showing the partition stiffness variation as a function of four parameters. The coefficient of determination is highest for E stud and shows the highest dependency. Further to compute the dependency index we used the inbuilt delta moment algorithm and derived the most important parameter out of these. 
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%205/index.png" width=800 align=left> 
