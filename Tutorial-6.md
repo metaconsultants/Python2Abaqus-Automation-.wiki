@@ -1,0 +1,1 @@
+The python script accessing the output database is needed when a specific activities need to performed. 
