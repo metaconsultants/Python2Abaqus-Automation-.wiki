@@ -1,4 +1,5 @@
-In this work, we have detailed the python scripting for computing the maximum stress or strain (equivalent-based / component).  
+In this work, we have detailed the python script for computing the maximum stress or strain (equivalent-based / component). As an example, we have considered a dogbone specimen and the dimensions are detailed below figure. 
 
 the the partition stiffness in finite element as a function of elastic modulus of c type stud, board, screw bonding stiffness in pull and shear direction (size 48S50). The variations within the parameters were considered uniform and in the range of +/- 5%. Under these conditions, more than 100 finite element models were generated. The partition stiffness of the system was derived by using displacement and partition height. 
-<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%205/partition_stiffness.png" width=300 align=left> 
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%206/dogbone_fig.png" width=600 align=left> 
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%206/dogbone_table.png" width=600 align=left> 
