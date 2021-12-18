@@ -3,6 +3,6 @@ In this work, we have detailed the python script for computing the maximum stres
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%206/dogbone_fig.png" width=600 align=left> 
 <img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%206/dogbone_table.png" width=600 align=left> 
 
-The first step in the scripting is to read the odb file from a  folder.  Then to extract the variables from odb in different step times, which needs to be stored in stepTimes. The next important variables are instance name and element set from which maximum field needs to be extracted. 
-
+The first step in the scripting is to read the odb file from a  folder.  Then to extract the variables from odb in different step times, which needs to be stored in stepTimes. The next important variables are instance name and element set from which maximum field needs to be extracted. it is also possible to extract the element id on which field variable is maximum.
+<img src="https://github.com/metaconsultants/Python2Abaqus-Automation-/blob/main/Tutorial%206/stress_strain.PNG" width=600 align=left> 
  
